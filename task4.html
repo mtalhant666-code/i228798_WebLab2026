@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4 - CSS Positioning</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sticky Navigation -->
+    <nav class="sticky-navbar">
+        <div class="nav-brand">Sticky Nav</div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#section1">Section 1</a></li>
+            <li><a href="#section2">Section 2</a></li>
+        </ul>
+    </nav>
+
+    <!-- Fixed Element -->
+    <div class="fixed-button">
+        <button>Fixed Button</button>
+    </div>
+
+    <!-- Relative Container with Absolute Child -->
+    <div class="positioning-content">
+        <h1>CSS Positioning Demonstration</h1>
+        
+        <div class="relative-container">
+            <h2>Relative Container</h2>
+            <p>This container uses position: relative</p>
+            <div class="absolute-badge">Absolute Badge</div>
+        </div>
+
+        <div id="section1" class="content-section">
+            <h2>Section 1</h2>
+            <p>Scroll down to see the sticky navigation in action. The fixed button stays visible while scrolling.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+
+        <div id="section2" class="content-section">
+            <h2>Section 2</h2>
+            <p>Notice how different positioning techniques work together:</p>
+            <ul>
+                <li><strong>Sticky:</strong> Navigation bar sticks to top when scrolling</li>
+                <li><strong>Fixed:</strong> Button remains in bottom-right corner</li>
+                <li><strong>Relative:</strong> Container acts as reference for absolute child</li>
+                <li><strong>Absolute:</strong> Badge positioned relative to its parent</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>Additional Content</h2>
+            <p>More content to enable scrolling and demonstrate positioning effects.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6 - Integrated Layout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="integrated-layout">
+        <!-- Header -->
+        <header class="integrated-header">
+            <h1>Student Portal</h1>
+            <a href="index.html" class="back-btn">← Back to Home</a>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="integrated-sidebar">
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#settings">Settings</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content with Flexbox -->
+        <main class="integrated-main">
+            <div class="badge-container">
+                <h2>My Courses</h2>
+                <span class="positioned-badge">NEW</span>
+            </div>
+
+            <div class="flex-container">
+                <div class="feature-card">
+                    <h3>Web Engineering</h3>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Data Science</h3>
+                </div>
+
+                <div class="feature-card">
+                    <h3>AI Systems</h3>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="integrated-footer">
+            <p>© 2026 CSS Lab</p>
+        </footer>
+    </div>
+</body>
+</html>
